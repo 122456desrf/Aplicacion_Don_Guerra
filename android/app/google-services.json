@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "153453010499",
+    "project_id": "don-guerra",
+    "storage_bucket": "don-guerra.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:153453010499:android:cf572f44457a22c2c93ef6",
+        "android_client_info": {
+          "package_name": "com.example.don_guerra_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCD0VmZuKDeX3aF2BV4HQy9wFZK8kxUUw0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
