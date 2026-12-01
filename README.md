@@ -8,11 +8,11 @@
 
 | Tipo de usuario | Dashboard | Funciones principales |
 |---|---|---|
-| **Administrador** | Resumen, Productos y Usuarios | Consulta indicadores, agrega/edita/elimina productos y elimina cuentas de clientes o artesanos. |
-| **Artesano** | Resumen y Pedidos | Consulta pedidos y actualiza su estado, fecha estimada y notas. |
-| **Cliente** | Inicio, Catálogo, Pedidos y Perfil | Consulta el catálogo, realiza pedidos y revisa su seguimiento. |
+| **Administrador** | Resumen, Productos y Usuarios | Consulta indicadores, agrega/edita/elimina productos y elimina cuentas de clientes o artesanos. Crea cuentas de artesanos. Rc |
+| **Artesano** | Resumen y Pedidos | Consulta pedidos y actualiza su estado, fecha estimada y notas. Recibe notificaciones.|
+| **Cliente** | Inicio, Catálogo, Pedidos y Perfil | Consulta el catálogo, realiza pedidos y revisa su seguimiento. Recibe notificaciones. |
 
-Las cuentas creadas desde el formulario público se registran como **cliente**. Los roles de artesano y administrador se asignan de manera controlada desde Supabase.
+Las cuentas creadas desde el formulario público se registran como **cliente**. Los roles de administrador se asignan de manera controlada desde Supabase, mientras que los artesanos pueden ser agregados en supabase o por el administrador desde su perfil.
 
 ## 3. Manejo de estado
 
@@ -100,12 +100,6 @@ Guardar las imágenes dentro de la carpeta `screenshots/` con estos nombres. Las
 ![11 Formulario de actualización del artesano](screenshots/11-formulario-artesano.png)
 
 ![12 Formulario de producto del administrador](screenshots/12-formulario-admin.png)
-
-### Evidencia de ejecución y navegación
-
-![13 Aplicación en dispositivo físico o emulador](screenshots/13-dispositivo.png)
-
-![14 Flujo de navegación entre pantallas](screenshots/14-flujo-navegacion.png)
 
 ## 7. Notificaciones push Android
 El proyecto incluye integración preparada con Firebase Cloud Messaging y Supabase: registro del token Android, campanita en los tres dashboards, historial de notificaciones y función de envío del lado del servidor.
