@@ -8,7 +8,7 @@
 
 | Tipo de usuario | Dashboard | Funciones principales |
 |---|---|---|
-| **Administrador** | Resumen, Productos y Usuarios | Consulta indicadores, agrega/edita/elimina productos y elimina cuentas de clientes o artesanos. Crea cuentas de artesanos. Rc |
+| **Administrador** | Resumen, Productos y Usuarios | Consulta indicadores, agrega/edita/elimina productos y elimina cuentas de clientes o artesanos. Crea cuentas de artesanos. Recibe notificaciones. |
 | **Artesano** | Resumen y Pedidos | Consulta pedidos y actualiza su estado, fecha estimada y notas. Recibe notificaciones.|
 | **Cliente** | Inicio, Catálogo, Pedidos y Perfil | Consulta el catálogo, realiza pedidos y revisa su seguimiento. Recibe notificaciones. |
 
