@@ -129,6 +129,8 @@ Haz clic en el siguiente enlace para obtener el instalador:
 ### Video del cliente y explicación de código
 [Ver documentación en Drive](https://drive.google.com/drive/folders/1JbHOb6V4SAQG1-defzqoVbYOZODue0fd?usp=sharing)
 
+### Encuesta
+[Ver documentación en Drive](https://docs.google.com/forms/d/1BdJRniKI-7aI9h3wwp6iOB6cNJC1ULXQ3Kp_xh8CweE/edit#responses)
 
 
 ## 7. Notificaciones push Android
