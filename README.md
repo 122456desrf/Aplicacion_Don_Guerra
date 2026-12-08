@@ -126,7 +126,7 @@ Guardar las imágenes dentro de la carpeta `screenshots/` con estos nombres. Las
 Haz clic en el siguiente enlace para obtener el instalador:
 **[Descargar APK (Android)](https://erika-pachuca.itch.io/don-guerra)**
 
-#### Video del cliente
+### Video del cliente
 <video src="Cliente.mp4" controls style="max-width: 730px;"></video>
 
 ## 7. Notificaciones push Android
