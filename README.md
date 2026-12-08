@@ -127,7 +127,7 @@ Haz clic en el siguiente enlace para obtener el instalador:
 **[Descargar APK (Android)](https://erika-pachuca.itch.io/don-guerra)**
 
 ### Video del cliente
-<video src="Cliente.mp4" controls style="max-width: 730px;"></video>
+
 
 ## 7. Notificaciones push Android
 El proyecto incluye integración preparada con Firebase Cloud Messaging y Supabase: registro del token Android, campanita en los tres dashboards, historial de notificaciones y función de envío del lado del servidor.
