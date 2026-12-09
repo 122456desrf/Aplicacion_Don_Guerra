@@ -83,8 +83,8 @@ Completar esta sección después de realizar la demostración en el dispositivo 
 
 ### Inicio y autenticación
 
-#### 01 Splashscreen
-<img src = "screenshots/01-splash.png" width = "250">
+|#### 01 Splashscreen| #### 02 Inicio de sesión | #### 03 Registro|
+|<img src = "screenshots/01-splash.png" width = "250">|<img src = "screenshots/02-login.png" width = "250">|<img src = "screenshots/03-registro.png" width = "250">|
 
 #### 02 Inicio de sesión
 <img src = "screenshots/02-login.png" width = "250">
