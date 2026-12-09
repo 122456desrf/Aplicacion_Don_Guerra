@@ -13,7 +13,7 @@ const flujoPedido = [
 extension EstadoPedidoX on EstadoPedido {
   String get etiqueta => switch (this) {
         EstadoPedido.solicitado => 'Solicitud recibida',
-        EstadoPedido.enElaboracion => 'En elaboración',
+        EstadoPedido.enElaboracion => 'En proceso de elaboración',
         EstadoPedido.terminado => 'Terminado',
         EstadoPedido.entregado => 'Entregado',
         EstadoPedido.cancelado => 'Cancelado',
