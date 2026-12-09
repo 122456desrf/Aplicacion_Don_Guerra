@@ -9,7 +9,7 @@ Todo el código está en `lib/`. Cada archivo tiene **una sola responsabilidad**
 
 ## Carpetas
 
-| Carpeta | Para qué sirve |
+| Carpeta | ¿Para qué sirve? |
 |---|---|
 | `lib/configuracion/` | Tema visual y navegación según el rol. |
 | `lib/modelos/` | Clases de datos (qué información maneja la app). |
