@@ -74,9 +74,9 @@ La URL y la clave publicable del proyecto Supabase se configuran en `lib/main.da
 
 Completar esta sección después de realizar la demostración en el dispositivo físico o emulador.
 
-- **Dispositivo o emulador:** [Escribir modelo o nombre]
-- **Fecha de demostración:** [Escribir fecha]
-- **Modalidad:** [Presencial / En línea]
+- **Dispositivo o emulador:** [ Dispositivo Motorola ]
+- **Fecha de demostración:** [ 9 de diciembre ]
+- **Modalidad:** [ Presencial ]
 - **Resultado:** [Indicar que la aplicación inició y qué flujos se demostraron]
 
 ## 6. Evidencias (capturas de pantalla)
