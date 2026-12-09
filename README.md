@@ -93,7 +93,7 @@ Guardar las imágenes dentro de la carpeta `screenshots/` con estos nombres. Las
 
 ### Dashboards
 
-![04 Dashboard administrador](screenshots/04-dashboard-admin.png)
+![04 Dashboard administrador](screenshots/04-dashboard-admin.jpeg)
 
 ![05 Dashboard artesano](screenshots/05-dashboard-artesano.png)
 
