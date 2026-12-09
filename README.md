@@ -81,8 +81,6 @@ Completar esta sección después de realizar la demostración en el dispositivo 
 
 ## 6. Evidencias (capturas de pantalla)
 
-Guardar las imágenes dentro de la carpeta `screenshots/` con estos nombres. Las capturas deben corresponder a la aplicación ejecutándose, no a imágenes de diseño.
-
 ### Inicio y autenticación
 
 #### 01 Splashscreen
