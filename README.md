@@ -85,39 +85,53 @@ Guardar las imágenes dentro de la carpeta `screenshots/` con estos nombres. Las
 
 ### Inicio y autenticación
 
-![01 Splashscreen](screenshots/01-splash.png)
+#### 01 Splashscreen
+<img src = "screenshots/01-splash.png" width = "250">
 
-![02 Inicio de sesión](screenshots/02-login.png)
+#### 02 Inicio de sesión
+<img src = "screenshots/02-login.png" width = "250">
 
-![03 Registro](screenshots/03-registro.png)
+#### 03 Registro
+<img src = "screenshots/03-registro.png" width = "250">
 
 ### Dashboards
 
-## 04 Dashboard administrador
+#### 04 Dashboard administrador
 <img src = "screenshots/04-dashboard-admin.jpeg" width = "250">
 
-![05 Dashboard artesano](screenshots/05-dashboard-artesano.png)
+#### 05 Dashboard artesano
+<img src = "screenshots/05-dashboard-artesano.png" width = "250">
 
-![06 Dashboard cliente](screenshots/06-dashboard-cliente.png)
+#### 06 Dashboard cliente
+<img src = "screenshots/06-dashboard-cliente.png" width = "250">
 
 ### Listas y estado vacío
 
-![07 Catálogo](screenshots/07-lista-principal.png)
+#### 07 Catálogo
+<img src = "screenshots/07-lista-principal.png" width = "250">
 
-![08 Lista de pedidos](screenshots/08-lista-detalle.png)
+#### 08 Lista de pedidos
+<img src = "screenshots/08-lista-detalle.png" width = "250">
 
-![09 Estado vacío](screenshots/09-lista-vacia.png)
+#### 09 Estado vacío
+<img src = "screenshots/09-lista-vacia.png" width = "250">
 
 ### Formularios
 
-![10 Formulario de pedido del cliente](screenshots/10-formulario-cliente.png)
+#### 10 Formulario de pedido del cliente
+<img src = "screenshots/10-formulario-cliente.png" width = "250">
 
-![11 Formulario de actualización del artesano](screenshots/11-formulario-artesano.png)
+#### 11 Formulario de actualización del artesano
+<img src = "screenshots/11-formulario-artesano.png" width = "250">
 
-![12 Formulario de producto del administrador](screenshots/12-formulario-admin.png)
+#### 12 Formulario de producto del administrador
+<img src = "screenshots/12-formulario-admin.png" width = "250">
+
 
 ### Evidencias
 ![13 Publicación de la App](screenshots/app_publicada.png)
+
+
 ### 14 Carta Firmada
 | Página 1 | Página 2 |
 | :---: | :---: |
