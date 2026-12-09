@@ -94,7 +94,7 @@ Guardar las imágenes dentro de la carpeta `screenshots/` con estos nombres. Las
 ### Dashboards
 
 ## 04 Dashboard administrador
-<img src = "04 Dashboard administrador" width = "250">
+<img src = "screenshots/04-dashboard-admin.jpeg" width = "250">
 
 ![05 Dashboard artesano](screenshots/05-dashboard-artesano.png)
 
