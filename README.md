@@ -142,6 +142,13 @@ Haz clic en el siguiente enlace para obtener el instalador:
 ### Video del cliente y explicación de código
 [Ver documentación en Drive](https://drive.google.com/drive/folders/1JbHOb6V4SAQG1-defzqoVbYOZODue0fd?usp=sharing)
 
+### Explicación del Código de la App
+[![Explicación Código de App](https://youtu.be/xiKxKAX7HcA)](https://youtu.be/xiKxKAX7HcA)
+
+### Vista del Cliente
+[![Demo Cliente](https://youtube.com/shorts/rAROEPvbB6M?feature=share)](https://youtube.com/shorts/rAROEPvbB6M?feature=share)
+
+
 ### Encuesta
 [Ver documentación en Drive](https://docs.google.com/forms/d/1BdJRniKI-7aI9h3wwp6iOB6cNJC1ULXQ3Kp_xh8CweE/edit#responses)
 
